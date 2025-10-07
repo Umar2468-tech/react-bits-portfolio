@@ -142,7 +142,7 @@ const RotatingText = forwardRef((props, ref) => {
 
     return (
         <motion.span
-            className={cn('flex flex-wrap whitespace-pre-wrap relative border-2 border-black w-20', mainClassName)}
+            className={cn('flex flex-wrap whitespace-pre-wrap relative border-2 border-black w-80', mainClassName)}
             {...rest}
             layout
             transition={transition}
